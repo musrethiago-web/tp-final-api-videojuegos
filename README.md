@@ -38,4 +38,27 @@ cd TPFINAL-FINAL   '''
 THIAGO MUSRE
 
 
+## Guía paso a paso: Instalación y Uso de la API
+
+### Paso 1: Clonar el repositorio
+Descarga el proyecto en tu computadora y entra a la carpeta principal:
+```bash
+git clone [https://github.com/musrethiago-web/tp-final-api-videojuegos.git](https://github.com/musrethiago-web/tp-final-api-videojuegos.git)
+cd tp-final-api-videojuegos
+ 
+
+ PASO 2
+
+ cd backend
+npm install
+
+PASO 3 
+
+npm run dev
+
+PASO 4 
+
+registrarse,iniciar sesion y luego disfrutar de la API.
+
+
 
